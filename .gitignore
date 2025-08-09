@@ -4,4 +4,7 @@
 [Bb]uild/
 [Bb]uilds/
 [Ll]ogs/
-[Mm]emoryCaptures/
+UserSettings/
+MemoryCaptures/
+.vs/
+.idea/
