@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5982903073522371448
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1280068522068703704}
+  - component: {fileID: 373117746796441675}
+  m_Layer: 0
+  m_Name: TypingController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1280068522068703704
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5982903073522371448}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 351, y: 197.3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &373117746796441675
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5982903073522371448}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e12ac4b896a61d946b3a3667bdb89816, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  storyParts:
+  - Kaelgor telah tumbang... napas terakhirnya menghilang dalam keheningan.
+  - Pasukan skeleton yang mengerikan itu pun ikut hancur berkeping-keping tanpa tuannya.
+  - Vlad berdiri di atas jasad musuh bebuyutannya, napasnya tersengal-sengal.
+  - Balas dendamnya sudah terlaksana, tapi kehampaan masih menggerogoti hatinya.
+  - Tiba-tiba, kekuatan artefak yang menyatu dengan tubuhnya bergetar hebat.
+  - Energi waktu mengalir dalam darahnya, lebih kuat dari sebelumnya.
+  - Sebuah suara bergema di dalam pikirannya.
+  - Kekuatan sejati telah terbangkit... waktu dapat dikembalikan sepenuhnya.
+  - Mata Vlad membulat. Ini bukan hanya time rewind biasa...
+  - Dia bisa mengembalikan waktu ke saat desanya masih utuh!
+  - Tanpa ragu, Vlad memusatkan seluruh kekuatan waktu yang mengalir dalam dirinya.
+  - Tubuhnya bersinar dengan cahaya artefak yang telah menyatu dengannya
+  - Cahaya putih menyilaukan menyelimuti seluruh dunia...
+  - Ketika cahaya memudar, Vlad berdiri di tengah desa Soara yang hijau dan damai.
+  - Warga desa berlalu lalang dengan senyuman ceria, tak ada yang tahu tentang tragedi
+    itu.
+  - Namun Vlad ingat semuanya... Kaelgor telah mati di masa depan.
+  - Kali ini, dia akan melindungi desanya dengan kekuatan abadi yang menyatu dalam
+    jiwanya.
+  - Vlad tersenyum. Kedamaian telah kembali, dan kali ini akan kekal selamanya.
+  typingSpeed: 0.05
+  textComponent: {fileID: 0}
+  continueButton: {fileID: 0}
+  skipButton: {fileID: 0}
+  nextSceneName: Level 1

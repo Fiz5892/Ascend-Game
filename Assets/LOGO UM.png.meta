@@ -1,0 +1,1030 @@
+fileFormatVersion: 2
+guid: ab658b32e9785b649bc8f27c83252418
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6628945023147610236
+    second: LOGO UM_0
+  - first:
+      213: 4581108273519277667
+    second: LOGO UM_1
+  - first:
+      213: -6598959582561313980
+    second: LOGO UM_2
+  - first:
+      213: -8619695669280632859
+    second: LOGO UM_3
+  - first:
+      213: -8645707046751589239
+    second: LOGO UM_4
+  - first:
+      213: 5669703590027717188
+    second: LOGO UM_5
+  - first:
+      213: 566849404519544715
+    second: LOGO UM_6
+  - first:
+      213: 617385198154576792
+    second: LOGO UM_7
+  - first:
+      213: 5052313434506427308
+    second: LOGO UM_8
+  - first:
+      213: 3115163914089614036
+    second: LOGO UM_9
+  - first:
+      213: 3338688212525943979
+    second: LOGO UM_10
+  - first:
+      213: 1101662955004594559
+    second: LOGO UM_11
+  - first:
+      213: -3875269279410512735
+    second: LOGO UM_12
+  - first:
+      213: 3650837930298269848
+    second: LOGO UM_13
+  - first:
+      213: -4258465734892360589
+    second: LOGO UM_14
+  - first:
+      213: 3971510185171659095
+    second: LOGO UM_15
+  - first:
+      213: 8093638533941647541
+    second: LOGO UM_16
+  - first:
+      213: 1938617199563081534
+    second: LOGO UM_17
+  - first:
+      213: -2809878961670098607
+    second: LOGO UM_18
+  - first:
+      213: -3020173871832165842
+    second: LOGO UM_19
+  - first:
+      213: 1490361606448881367
+    second: LOGO UM_20
+  - first:
+      213: -158316158652672694
+    second: LOGO UM_21
+  - first:
+      213: -3240633240114708801
+    second: LOGO UM_22
+  - first:
+      213: -4982754996317146033
+    second: LOGO UM_23
+  - first:
+      213: 1637974144015056990
+    second: LOGO UM_24
+  - first:
+      213: -9212491686033913298
+    second: LOGO UM_25
+  - first:
+      213: -1878173073971769151
+    second: LOGO UM_26
+  - first:
+      213: 1476535549329358244
+    second: LOGO UM_27
+  - first:
+      213: 2629251906897389341
+    second: LOGO UM_28
+  - first:
+      213: 3463417090660676987
+    second: LOGO UM_29
+  - first:
+      213: 7132318900735957300
+    second: LOGO UM_30
+  - first:
+      213: -7353603748608910217
+    second: LOGO UM_31
+  - first:
+      213: 7900048794370442242
+    second: LOGO UM_32
+  - first:
+      213: -6038375720532094544
+    second: LOGO UM_33
+  - first:
+      213: -3399846948438585480
+    second: LOGO UM_34
+  - first:
+      213: 8602475855942383823
+    second: LOGO UM_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LOGO UM_0
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 133
+        width: 1239
+        height: 1242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f61b38f914104a0800000000000000
+      internalID: -6628945023147610236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_1
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 140
+        width: 53
+        height: 1223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36638b8f3bd539f30800000000000000
+      internalID: 4581108273519277667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_2
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 629
+        width: 1833
+        height: 739
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bd542f839cb64a0800000000000000
+      internalID: -6598959582561313980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_3
+      rect:
+        serializedVersion: 2
+        x: 2319
+        y: 440
+        width: 79
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef0e883570b06880800000000000000
+      internalID: -8619695669280632859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_4
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 440
+        width: 103
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ca7467f37440880800000000000000
+      internalID: -8645707046751589239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_5
+      rect:
+        serializedVersion: 2
+        x: 2507
+        y: 438
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44aeb513065deae40800000000000000
+      internalID: 5669703590027717188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_6
+      rect:
+        serializedVersion: 2
+        x: 2593
+        y: 438
+        width: 97
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b877785b78addd700800000000000000
+      internalID: 566849404519544715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_7
+      rect:
+        serializedVersion: 2
+        x: 2705
+        y: 440
+        width: 30
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89376911194619800800000000000000
+      internalID: 617385198154576792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_8
+      rect:
+        serializedVersion: 2
+        x: 2755
+        y: 440
+        width: 30
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab70b5ec4c6d1640800000000000000
+      internalID: 5052313434506427308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_9
+      rect:
+        serializedVersion: 2
+        x: 2801
+        y: 438
+        width: 97
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da4d6433194b3b20800000000000000
+      internalID: 3115163914089614036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_10
+      rect:
+        serializedVersion: 2
+        x: 2912
+        y: 440
+        width: 92
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac846b7d37655e20800000000000000
+      internalID: 3338688212525943979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_11
+      rect:
+        serializedVersion: 2
+        x: 3018
+        y: 438
+        width: 75
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f798147ee94e94f00800000000000000
+      internalID: 1101662955004594559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_12
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 438
+        width: 96
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac90c75f17483ac0800000000000000
+      internalID: -3875269279410512735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_13
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 315
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89063ff21c16aa230800000000000000
+      internalID: 3650837930298269848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_14
+      rect:
+        serializedVersion: 2
+        x: 2015
+        y: 208
+        width: 76
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c6197f9f3e6e4c0800000000000000
+      internalID: -4258465734892360589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_15
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 315
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759a001b873ad1730800000000000000
+      internalID: 3971510185171659095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_16
+      rect:
+        serializedVersion: 2
+        x: 2837
+        y: 208
+        width: 31
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8510c5d51625070800000000000000
+      internalID: 8093638533941647541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_17
+      rect:
+        serializedVersion: 2
+        x: 3431
+        y: 205
+        width: 67
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e378b6f521a57ea10800000000000000
+      internalID: 1938617199563081534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_18
+      rect:
+        serializedVersion: 2
+        x: 3510
+        y: 315
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1517fc3c8fd4109d0800000000000000
+      internalID: -2809878961670098607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_19
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 206
+        width: 30
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2217897ddf2616d0800000000000000
+      internalID: -3020173871832165842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_20
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 206
+        width: 90
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de144b1cf3dea410800000000000000
+      internalID: 1490361606448881367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_21
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 205
+        width: 97
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a459d41ea4c8dcdf0800000000000000
+      internalID: -158316158652672694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_22
+      rect:
+        serializedVersion: 2
+        x: 2204
+        y: 205
+        width: 103
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbeb3abdc35f603d0800000000000000
+      internalID: -3240633240114708801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_23
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 208
+        width: 60
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44b6b90bb2b9dab0800000000000000
+      internalID: -4982754996317146033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_24
+      rect:
+        serializedVersion: 2
+        x: 2402
+        y: 208
+        width: 90
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50ca4d3ec04bb610800000000000000
+      internalID: 1637974144015056990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_25
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 208
+        width: 30
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a85b51f97a62080800000000000000
+      internalID: -9212491686033913298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_26
+      rect:
+        serializedVersion: 2
+        x: 2563
+        y: 208
+        width: 92
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0953b4a836fe5e0800000000000000
+      internalID: -1878173073971769151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_27
+      rect:
+        serializedVersion: 2
+        x: 2669
+        y: 162
+        width: 102
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad33045245bd7410800000000000000
+      internalID: 1476535549329358244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_28
+      rect:
+        serializedVersion: 2
+        x: 2890
+        y: 208
+        width: 91
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1723afcdaafc7420800000000000000
+      internalID: 2629251906897389341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_29
+      rect:
+        serializedVersion: 2
+        x: 3002
+        y: 208
+        width: 90
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75b8d57e77801030800000000000000
+      internalID: 3463417090660676987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_30
+      rect:
+        serializedVersion: 2
+        x: 3107
+        y: 205
+        width: 103
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439db2760461bf260800000000000000
+      internalID: 7132318900735957300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_31
+      rect:
+        serializedVersion: 2
+        x: 3212
+        y: 208
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c5f290a50c2f990800000000000000
+      internalID: -7353603748608910217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_32
+      rect:
+        serializedVersion: 2
+        x: 3316
+        y: 205
+        width: 103
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20404b0b58c92ad60800000000000000
+      internalID: 7900048794370442242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_33
+      rect:
+        serializedVersion: 2
+        x: 3513
+        y: 208
+        width: 30
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1575d5641633ca0800000000000000
+      internalID: -6038375720532094544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_34
+      rect:
+        serializedVersion: 2
+        x: 3558
+        y: 205
+        width: 103
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f4f9ba63151d0d0800000000000000
+      internalID: -3399846948438585480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LOGO UM_35
+      rect:
+        serializedVersion: 2
+        x: 3676
+        y: 208
+        width: 91
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8f15e8632226770800000000000000
+      internalID: 8602475855942383823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
